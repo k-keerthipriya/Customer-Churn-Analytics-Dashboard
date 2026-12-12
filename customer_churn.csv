@@ -1,0 +1,37 @@
+CustomerID,Gender,SeniorCitizen,Partner,Dependents,TenureMonths,PhoneService,InternetService,Contract,MonthlyCharges,TotalCharges,Churn
+C001,Female,0,Yes,No,2,Yes,Fiber optic,Month-to-month,85.7,171.4,Yes
+C002,Male,0,No,No,45,Yes,DSL,One year,55.2,2484.0,No
+C003,Female,1,Yes,Yes,68,Yes,Fiber optic,Two year,92.1,6262.8,No
+C004,Male,0,No,No,5,Yes,Fiber optic,Month-to-month,99.5,497.5,Yes
+C005,Female,0,No,Yes,32,No,DSL,One year,40.3,1289.6,No
+C006,Male,1,Yes,No,9,Yes,Fiber optic,Month-to-month,89.8,808.2,Yes
+C007,Female,0,Yes,Yes,58,Yes,DSL,Two year,62.4,3619.2,No
+C008,Male,0,No,No,1,Yes,Fiber optic,Month-to-month,104.2,104.2,Yes
+C009,Female,0,No,No,24,Yes,DSL,Month-to-month,50.1,1202.4,No
+C010,Male,0,Yes,Yes,72,Yes,Fiber optic,Two year,95.6,6883.2,No
+C011,Female,1,No,No,7,Yes,Fiber optic,Month-to-month,94.3,660.1,Yes
+C012,Male,0,Yes,No,38,No,DSL,One year,39.8,1512.4,No
+C013,Female,0,Yes,No,15,Yes,Fiber optic,Month-to-month,88.6,1329.0,Yes
+C014,Male,0,No,Yes,64,Yes,DSL,Two year,58.7,3756.8,No
+C015,Female,0,No,No,3,Yes,Fiber optic,Month-to-month,101.4,304.2,Yes
+C016,Male,1,Yes,Yes,52,Yes,DSL,One year,67.5,3510.0,No
+C017,Female,0,Yes,Yes,29,Yes,Fiber optic,Month-to-month,79.9,2317.1,No
+C018,Male,0,No,No,11,Yes,Fiber optic,Month-to-month,97.2,1069.2,Yes
+C019,Female,0,No,Yes,70,No,DSL,Two year,35.6,2492.0,No
+C020,Male,0,Yes,No,6,Yes,Fiber optic,Month-to-month,90.5,543.0,Yes
+C021,Female,1,Yes,No,41,Yes,DSL,One year,63.2,2591.2,No
+C022,Male,0,No,No,18,Yes,Fiber optic,Month-to-month,86.4,1555.2,Yes
+C023,Female,0,Yes,Yes,55,Yes,DSL,Two year,57.9,3184.5,No
+C024,Male,0,No,No,4,Yes,Fiber optic,Month-to-month,103.8,415.2,Yes
+C025,Female,0,No,No,36,No,DSL,One year,42.5,1530.0,No
+C026,Male,1,Yes,No,13,Yes,Fiber optic,Month-to-month,91.7,1192.1,Yes
+C027,Female,0,Yes,No,61,Yes,DSL,Two year,60.8,3708.8,No
+C028,Male,0,No,Yes,27,Yes,Fiber optic,One year,82.3,2222.1,No
+C029,Female,1,No,No,8,Yes,Fiber optic,Month-to-month,96.1,768.8,Yes
+C030,Male,0,Yes,Yes,48,Yes,DSL,One year,59.4,2851.2,No
+C031,Female,0,No,No,10,Yes,Fiber optic,Month-to-month,93.5,935.0,Yes
+C032,Male,0,Yes,No,66,Yes,DSL,Two year,54.8,3616.8,No
+C033,Female,0,Yes,Yes,21,No,DSL,Month-to-month,38.7,812.7,No
+C034,Male,1,No,No,2,Yes,Fiber optic,Month-to-month,105.1,210.2,Yes
+C035,Female,0,No,Yes,43,Yes,DSL,One year,61.6,2648.8,No
+C036,Male,0,Yes,No,31,Yes,Fiber optic,Month-to-month,87.9,2724.9,No
